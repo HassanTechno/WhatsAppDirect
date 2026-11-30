@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">WhatsApp Direct</string>
+    <string name="hint_phone">شماره تلفن را با کد کشور وارد کنید</string>
+    <string name="hint_message">متن ارسالی</string>
+    <string name="action_send">فرستادن</string>
+    <string name="error_empty_fields">Please Enter Msg Or Number !!</string>
 </resources>
